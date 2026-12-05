@@ -1,0 +1,507 @@
+[
+  {
+    "image": "12/hankaku.png",
+    "pixel_size": 12,
+    "family": "hankaku",
+    "charset_registry": "JISX0201.1976",
+    "sources": [
+      "12/latin1/font_src.bit",
+      "12/hankaku/font_src_diff.bit"
+    ],
+    "glyph_count": 256,
+    "image_width": 128,
+    "image_height": 224,
+    "font_bounding_box": [
+      6,
+      12,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      6,
+      12,
+      0,
+      -2
+    ],
+    "columns": 16,
+    "rows": 16,
+    "cell_width": 8,
+    "cell_height": 14,
+    "padding": 1,
+    "order": "byte code (0x00-based)",
+    "mapping": "12/hankaku.json"
+  },
+  {
+    "image": "12/kanjic.png",
+    "pixel_size": 12,
+    "family": "kanjic",
+    "charset_registry": "JISX0208.1990",
+    "sources": [
+      "12/kanjic/font_src.bit"
+    ],
+    "glyph_count": 6879,
+    "image_width": 1316,
+    "image_height": 1176,
+    "font_bounding_box": [
+      12,
+      12,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      12,
+      12,
+      0,
+      -2
+    ],
+    "columns": 94,
+    "rows": 84,
+    "cell_width": 14,
+    "cell_height": 14,
+    "padding": 1,
+    "order": "JIS row/cell (0x21-based)",
+    "mapping": "12/kanjic.json"
+  },
+  {
+    "image": "12/kanjip.png",
+    "pixel_size": 12,
+    "family": "kanjip",
+    "charset_registry": "JISX0208.1990",
+    "sources": [
+      "12/kanjic/font_src.bit",
+      "12/kanjip/font_src_diff.bit"
+    ],
+    "glyph_count": 6879,
+    "image_width": 1316,
+    "image_height": 1260,
+    "font_bounding_box": [
+      12,
+      12,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      12,
+      13,
+      0,
+      -2
+    ],
+    "columns": 94,
+    "rows": 84,
+    "cell_width": 14,
+    "cell_height": 15,
+    "padding": 1,
+    "order": "JIS row/cell (0x21-based)",
+    "mapping": "12/kanjip.json"
+  },
+  {
+    "image": "12/latin1.png",
+    "pixel_size": 12,
+    "family": "latin1",
+    "charset_registry": "ISO8859",
+    "sources": [
+      "12/latin1/font_src.bit"
+    ],
+    "glyph_count": 256,
+    "image_width": 128,
+    "image_height": 224,
+    "font_bounding_box": [
+      6,
+      12,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      6,
+      12,
+      0,
+      -2
+    ],
+    "columns": 16,
+    "rows": 16,
+    "cell_width": 8,
+    "cell_height": 14,
+    "padding": 1,
+    "order": "byte code (0x00-based)",
+    "mapping": "12/latin1.json"
+  },
+  {
+    "image": "12/marumoji.png",
+    "pixel_size": 12,
+    "family": "marumoji",
+    "charset_registry": "JISX0208.1990",
+    "sources": [
+      "12/kanjic/font_src.bit",
+      "12/marumoji/font_src_diff.bit"
+    ],
+    "glyph_count": 6879,
+    "image_width": 1316,
+    "image_height": 1176,
+    "font_bounding_box": [
+      12,
+      12,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      12,
+      12,
+      0,
+      -2
+    ],
+    "columns": 94,
+    "rows": 84,
+    "cell_width": 14,
+    "cell_height": 14,
+    "padding": 1,
+    "order": "JIS row/cell (0x21-based)",
+    "mapping": "12/marumoji.json"
+  },
+  {
+    "image": "12/mincho.png",
+    "pixel_size": 12,
+    "family": "mincho",
+    "charset_registry": "JISX0208.1990",
+    "sources": [
+      "12/kanjic/font_src.bit",
+      "12/mincho/font_src_diff.bit"
+    ],
+    "glyph_count": 6879,
+    "image_width": 1316,
+    "image_height": 1176,
+    "font_bounding_box": [
+      12,
+      12,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      12,
+      12,
+      0,
+      -2
+    ],
+    "columns": 94,
+    "rows": 84,
+    "cell_width": 14,
+    "cell_height": 14,
+    "padding": 1,
+    "order": "JIS row/cell (0x21-based)",
+    "mapping": "12/mincho.json"
+  },
+  {
+    "image": "14/hankaku.png",
+    "pixel_size": 14,
+    "family": "hankaku",
+    "charset_registry": "JISX0201.1976",
+    "sources": [
+      "14/latin1/font_src.bit",
+      "14/hankaku/font_src_diff.bit"
+    ],
+    "glyph_count": 221,
+    "image_width": 144,
+    "image_height": 256,
+    "font_bounding_box": [
+      7,
+      14,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      7,
+      14,
+      0,
+      -2
+    ],
+    "columns": 16,
+    "rows": 16,
+    "cell_width": 9,
+    "cell_height": 16,
+    "padding": 1,
+    "order": "byte code (0x00-based)",
+    "mapping": "14/hankaku.json"
+  },
+  {
+    "image": "14/kanjic.png",
+    "pixel_size": 14,
+    "family": "kanjic",
+    "charset_registry": "JISX0208.1990",
+    "sources": [
+      "14/kanjic/font_src.bit"
+    ],
+    "glyph_count": 6879,
+    "image_width": 1504,
+    "image_height": 1344,
+    "font_bounding_box": [
+      14,
+      14,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      14,
+      14,
+      0,
+      -2
+    ],
+    "columns": 94,
+    "rows": 84,
+    "cell_width": 16,
+    "cell_height": 16,
+    "padding": 1,
+    "order": "JIS row/cell (0x21-based)",
+    "mapping": "14/kanjic.json"
+  },
+  {
+    "image": "14/latin1.png",
+    "pixel_size": 14,
+    "family": "latin1",
+    "charset_registry": "ISO8859",
+    "sources": [
+      "14/latin1/font_src.bit"
+    ],
+    "glyph_count": 221,
+    "image_width": 144,
+    "image_height": 256,
+    "font_bounding_box": [
+      7,
+      14,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      7,
+      14,
+      0,
+      -2
+    ],
+    "columns": 16,
+    "rows": 16,
+    "cell_width": 9,
+    "cell_height": 16,
+    "padding": 1,
+    "order": "byte code (0x00-based)",
+    "mapping": "14/latin1.json"
+  },
+  {
+    "image": "14/mincho.png",
+    "pixel_size": 14,
+    "family": "mincho",
+    "charset_registry": "JISX0208.1990",
+    "sources": [
+      "14/kanjic/font_src.bit",
+      "14/mincho/font_src_diff.bit"
+    ],
+    "glyph_count": 6879,
+    "image_width": 1504,
+    "image_height": 1344,
+    "font_bounding_box": [
+      14,
+      14,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      14,
+      14,
+      0,
+      -2
+    ],
+    "columns": 94,
+    "rows": 84,
+    "cell_width": 16,
+    "cell_height": 16,
+    "padding": 1,
+    "order": "JIS row/cell (0x21-based)",
+    "mapping": "14/mincho.json"
+  },
+  {
+    "image": "16/hankaku.png",
+    "pixel_size": 16,
+    "family": "hankaku",
+    "charset_registry": "JISX0201.1976",
+    "sources": [
+      "16/latin1/font_src.bit",
+      "16/hankaku/font_src_diff.bit"
+    ],
+    "glyph_count": 221,
+    "image_width": 160,
+    "image_height": 288,
+    "font_bounding_box": [
+      8,
+      16,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      8,
+      16,
+      0,
+      -2
+    ],
+    "columns": 16,
+    "rows": 16,
+    "cell_width": 10,
+    "cell_height": 18,
+    "padding": 1,
+    "order": "byte code (0x00-based)",
+    "mapping": "16/hankaku.json"
+  },
+  {
+    "image": "16/kanjic.png",
+    "pixel_size": 16,
+    "family": "kanjic",
+    "charset_registry": "JISX0208.1983",
+    "sources": [
+      "16/kanjic/font_src.bit"
+    ],
+    "glyph_count": 6879,
+    "image_width": 1692,
+    "image_height": 1512,
+    "font_bounding_box": [
+      16,
+      16,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      16,
+      16,
+      0,
+      -2
+    ],
+    "columns": 94,
+    "rows": 84,
+    "cell_width": 18,
+    "cell_height": 18,
+    "padding": 1,
+    "order": "JIS row/cell (0x21-based)",
+    "mapping": "16/kanjic.json"
+  },
+  {
+    "image": "16/latin1.png",
+    "pixel_size": 16,
+    "family": "latin1",
+    "charset_registry": "ISO8859",
+    "sources": [
+      "16/latin1/font_src.bit"
+    ],
+    "glyph_count": 221,
+    "image_width": 160,
+    "image_height": 288,
+    "font_bounding_box": [
+      8,
+      16,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      8,
+      16,
+      0,
+      -2
+    ],
+    "columns": 16,
+    "rows": 16,
+    "cell_width": 10,
+    "cell_height": 18,
+    "padding": 1,
+    "order": "byte code (0x00-based)",
+    "mapping": "16/latin1.json"
+  },
+  {
+    "image": "16/mincho.png",
+    "pixel_size": 16,
+    "family": "mincho",
+    "charset_registry": "JISX0208.1983",
+    "sources": [
+      "16/kanjic/font_src.bit",
+      "16/mincho/font_src_diff.bit"
+    ],
+    "glyph_count": 6879,
+    "image_width": 1692,
+    "image_height": 1512,
+    "font_bounding_box": [
+      16,
+      16,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      16,
+      16,
+      0,
+      -2
+    ],
+    "columns": 94,
+    "rows": 84,
+    "cell_width": 18,
+    "cell_height": 18,
+    "padding": 1,
+    "order": "JIS row/cell (0x21-based)",
+    "mapping": "16/mincho.json"
+  },
+  {
+    "image": "18/hankaku.png",
+    "pixel_size": 18,
+    "family": "hankaku",
+    "charset_registry": "JISX0201.1976",
+    "sources": [
+      "18/latin1/font_src.bit",
+      "18/hankaku/font_src_diff.bit"
+    ],
+    "glyph_count": 221,
+    "image_width": 176,
+    "image_height": 320,
+    "font_bounding_box": [
+      9,
+      18,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      9,
+      18,
+      0,
+      -2
+    ],
+    "columns": 16,
+    "rows": 16,
+    "cell_width": 11,
+    "cell_height": 20,
+    "padding": 1,
+    "order": "byte code (0x00-based)",
+    "mapping": "18/hankaku.json"
+  },
+  {
+    "image": "18/latin1.png",
+    "pixel_size": 18,
+    "family": "latin1",
+    "charset_registry": "ISO8859",
+    "sources": [
+      "18/latin1/font_src.bit"
+    ],
+    "glyph_count": 221,
+    "image_width": 176,
+    "image_height": 320,
+    "font_bounding_box": [
+      9,
+      18,
+      0,
+      -2
+    ],
+    "canvas_bounding_box": [
+      9,
+      18,
+      0,
+      -2
+    ],
+    "columns": 16,
+    "rows": 16,
+    "cell_width": 11,
+    "cell_height": 20,
+    "padding": 1,
+    "order": "byte code (0x00-based)",
+    "mapping": "18/latin1.json"
+  }
+]

@@ -1,0 +1,1 @@
+PASS: 16 atlases, 56870 glyphs, 3609813 foreground pixels match source data. PNG CRCs, dimensions, transparency, glyph metrics and character positions verified.

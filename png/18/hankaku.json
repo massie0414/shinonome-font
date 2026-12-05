@@ -1,0 +1,4453 @@
+{
+  "image": "hankaku.png",
+  "pixel_size": 18,
+  "family": "hankaku",
+  "charset_registry": "JISX0201.1976",
+  "sources": [
+    "18/latin1/font_src.bit",
+    "18/hankaku/font_src_diff.bit"
+  ],
+  "glyph_count": 221,
+  "image_width": 176,
+  "image_height": 320,
+  "font_bounding_box": [
+    9,
+    18,
+    0,
+    -2
+  ],
+  "canvas_bounding_box": [
+    9,
+    18,
+    0,
+    -2
+  ],
+  "columns": 16,
+  "rows": 16,
+  "cell_width": 11,
+  "cell_height": 20,
+  "padding": 1,
+  "order": "byte code (0x00-based)",
+  "glyphs": [
+    {
+      "encoding": 1,
+      "encoding_hex": "0001",
+      "character": null,
+      "unicode": null,
+      "x": 12,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 2,
+      "encoding_hex": "0002",
+      "character": null,
+      "unicode": null,
+      "x": 23,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 3,
+      "encoding_hex": "0003",
+      "character": null,
+      "unicode": null,
+      "x": 34,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 4,
+      "encoding_hex": "0004",
+      "character": null,
+      "unicode": null,
+      "x": 45,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 5,
+      "encoding_hex": "0005",
+      "character": null,
+      "unicode": null,
+      "x": 56,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 6,
+      "encoding_hex": "0006",
+      "character": null,
+      "unicode": null,
+      "x": 67,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 7,
+      "encoding_hex": "0007",
+      "character": null,
+      "unicode": null,
+      "x": 78,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 8,
+      "encoding_hex": "0008",
+      "character": null,
+      "unicode": null,
+      "x": 89,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 9,
+      "encoding_hex": "0009",
+      "character": null,
+      "unicode": null,
+      "x": 100,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 10,
+      "encoding_hex": "000A",
+      "character": null,
+      "unicode": null,
+      "x": 111,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 11,
+      "encoding_hex": "000B",
+      "character": null,
+      "unicode": null,
+      "x": 122,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 12,
+      "encoding_hex": "000C",
+      "character": null,
+      "unicode": null,
+      "x": 133,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 13,
+      "encoding_hex": "000D",
+      "character": null,
+      "unicode": null,
+      "x": 144,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 14,
+      "encoding_hex": "000E",
+      "character": null,
+      "unicode": null,
+      "x": 155,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 15,
+      "encoding_hex": "000F",
+      "character": null,
+      "unicode": null,
+      "x": 166,
+      "y": 1,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 16,
+      "encoding_hex": "0010",
+      "character": null,
+      "unicode": null,
+      "x": 1,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 17,
+      "encoding_hex": "0011",
+      "character": null,
+      "unicode": null,
+      "x": 12,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 18,
+      "encoding_hex": "0012",
+      "character": null,
+      "unicode": null,
+      "x": 23,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 19,
+      "encoding_hex": "0013",
+      "character": null,
+      "unicode": null,
+      "x": 34,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 20,
+      "encoding_hex": "0014",
+      "character": null,
+      "unicode": null,
+      "x": 45,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 21,
+      "encoding_hex": "0015",
+      "character": null,
+      "unicode": null,
+      "x": 56,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 22,
+      "encoding_hex": "0016",
+      "character": null,
+      "unicode": null,
+      "x": 67,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 23,
+      "encoding_hex": "0017",
+      "character": null,
+      "unicode": null,
+      "x": 78,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 24,
+      "encoding_hex": "0018",
+      "character": null,
+      "unicode": null,
+      "x": 89,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 25,
+      "encoding_hex": "0019",
+      "character": null,
+      "unicode": null,
+      "x": 100,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 26,
+      "encoding_hex": "001A",
+      "character": null,
+      "unicode": null,
+      "x": 111,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 27,
+      "encoding_hex": "001B",
+      "character": null,
+      "unicode": null,
+      "x": 122,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 28,
+      "encoding_hex": "001C",
+      "character": null,
+      "unicode": null,
+      "x": 133,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 29,
+      "encoding_hex": "001D",
+      "character": null,
+      "unicode": null,
+      "x": 144,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 30,
+      "encoding_hex": "001E",
+      "character": null,
+      "unicode": null,
+      "x": 155,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 31,
+      "encoding_hex": "001F",
+      "character": null,
+      "unicode": null,
+      "x": 166,
+      "y": 21,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 32,
+      "encoding_hex": "0020",
+      "character": " ",
+      "unicode": "U+0020",
+      "x": 1,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 33,
+      "encoding_hex": "0021",
+      "character": "!",
+      "unicode": "U+0021",
+      "x": 12,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 34,
+      "encoding_hex": "0022",
+      "character": "\"",
+      "unicode": "U+0022",
+      "x": 23,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 35,
+      "encoding_hex": "0023",
+      "character": "#",
+      "unicode": "U+0023",
+      "x": 34,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 36,
+      "encoding_hex": "0024",
+      "character": "$",
+      "unicode": "U+0024",
+      "x": 45,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 37,
+      "encoding_hex": "0025",
+      "character": "%",
+      "unicode": "U+0025",
+      "x": 56,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 38,
+      "encoding_hex": "0026",
+      "character": "&",
+      "unicode": "U+0026",
+      "x": 67,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 39,
+      "encoding_hex": "0027",
+      "character": "'",
+      "unicode": "U+0027",
+      "x": 78,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 40,
+      "encoding_hex": "0028",
+      "character": "(",
+      "unicode": "U+0028",
+      "x": 89,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 41,
+      "encoding_hex": "0029",
+      "character": ")",
+      "unicode": "U+0029",
+      "x": 100,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 42,
+      "encoding_hex": "002A",
+      "character": "*",
+      "unicode": "U+002A",
+      "x": 111,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 43,
+      "encoding_hex": "002B",
+      "character": "+",
+      "unicode": "U+002B",
+      "x": 122,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 44,
+      "encoding_hex": "002C",
+      "character": ",",
+      "unicode": "U+002C",
+      "x": 133,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 45,
+      "encoding_hex": "002D",
+      "character": "-",
+      "unicode": "U+002D",
+      "x": 144,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 46,
+      "encoding_hex": "002E",
+      "character": ".",
+      "unicode": "U+002E",
+      "x": 155,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 47,
+      "encoding_hex": "002F",
+      "character": "/",
+      "unicode": "U+002F",
+      "x": 166,
+      "y": 41,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 48,
+      "encoding_hex": "0030",
+      "character": "0",
+      "unicode": "U+0030",
+      "x": 1,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 49,
+      "encoding_hex": "0031",
+      "character": "1",
+      "unicode": "U+0031",
+      "x": 12,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 50,
+      "encoding_hex": "0032",
+      "character": "2",
+      "unicode": "U+0032",
+      "x": 23,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 51,
+      "encoding_hex": "0033",
+      "character": "3",
+      "unicode": "U+0033",
+      "x": 34,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 52,
+      "encoding_hex": "0034",
+      "character": "4",
+      "unicode": "U+0034",
+      "x": 45,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 53,
+      "encoding_hex": "0035",
+      "character": "5",
+      "unicode": "U+0035",
+      "x": 56,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 54,
+      "encoding_hex": "0036",
+      "character": "6",
+      "unicode": "U+0036",
+      "x": 67,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 55,
+      "encoding_hex": "0037",
+      "character": "7",
+      "unicode": "U+0037",
+      "x": 78,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 56,
+      "encoding_hex": "0038",
+      "character": "8",
+      "unicode": "U+0038",
+      "x": 89,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 57,
+      "encoding_hex": "0039",
+      "character": "9",
+      "unicode": "U+0039",
+      "x": 100,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 58,
+      "encoding_hex": "003A",
+      "character": ":",
+      "unicode": "U+003A",
+      "x": 111,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 59,
+      "encoding_hex": "003B",
+      "character": ";",
+      "unicode": "U+003B",
+      "x": 122,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 60,
+      "encoding_hex": "003C",
+      "character": "<",
+      "unicode": "U+003C",
+      "x": 133,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 61,
+      "encoding_hex": "003D",
+      "character": "=",
+      "unicode": "U+003D",
+      "x": 144,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 62,
+      "encoding_hex": "003E",
+      "character": ">",
+      "unicode": "U+003E",
+      "x": 155,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 63,
+      "encoding_hex": "003F",
+      "character": "?",
+      "unicode": "U+003F",
+      "x": 166,
+      "y": 61,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 64,
+      "encoding_hex": "0040",
+      "character": "@",
+      "unicode": "U+0040",
+      "x": 1,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 65,
+      "encoding_hex": "0041",
+      "character": "A",
+      "unicode": "U+0041",
+      "x": 12,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 66,
+      "encoding_hex": "0042",
+      "character": "B",
+      "unicode": "U+0042",
+      "x": 23,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 67,
+      "encoding_hex": "0043",
+      "character": "C",
+      "unicode": "U+0043",
+      "x": 34,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 68,
+      "encoding_hex": "0044",
+      "character": "D",
+      "unicode": "U+0044",
+      "x": 45,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 69,
+      "encoding_hex": "0045",
+      "character": "E",
+      "unicode": "U+0045",
+      "x": 56,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 70,
+      "encoding_hex": "0046",
+      "character": "F",
+      "unicode": "U+0046",
+      "x": 67,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 71,
+      "encoding_hex": "0047",
+      "character": "G",
+      "unicode": "U+0047",
+      "x": 78,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 72,
+      "encoding_hex": "0048",
+      "character": "H",
+      "unicode": "U+0048",
+      "x": 89,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 73,
+      "encoding_hex": "0049",
+      "character": "I",
+      "unicode": "U+0049",
+      "x": 100,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 74,
+      "encoding_hex": "004A",
+      "character": "J",
+      "unicode": "U+004A",
+      "x": 111,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 75,
+      "encoding_hex": "004B",
+      "character": "K",
+      "unicode": "U+004B",
+      "x": 122,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 76,
+      "encoding_hex": "004C",
+      "character": "L",
+      "unicode": "U+004C",
+      "x": 133,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 77,
+      "encoding_hex": "004D",
+      "character": "M",
+      "unicode": "U+004D",
+      "x": 144,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 78,
+      "encoding_hex": "004E",
+      "character": "N",
+      "unicode": "U+004E",
+      "x": 155,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 79,
+      "encoding_hex": "004F",
+      "character": "O",
+      "unicode": "U+004F",
+      "x": 166,
+      "y": 81,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 80,
+      "encoding_hex": "0050",
+      "character": "P",
+      "unicode": "U+0050",
+      "x": 1,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 81,
+      "encoding_hex": "0051",
+      "character": "Q",
+      "unicode": "U+0051",
+      "x": 12,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 82,
+      "encoding_hex": "0052",
+      "character": "R",
+      "unicode": "U+0052",
+      "x": 23,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 83,
+      "encoding_hex": "0053",
+      "character": "S",
+      "unicode": "U+0053",
+      "x": 34,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 84,
+      "encoding_hex": "0054",
+      "character": "T",
+      "unicode": "U+0054",
+      "x": 45,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 85,
+      "encoding_hex": "0055",
+      "character": "U",
+      "unicode": "U+0055",
+      "x": 56,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 86,
+      "encoding_hex": "0056",
+      "character": "V",
+      "unicode": "U+0056",
+      "x": 67,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 87,
+      "encoding_hex": "0057",
+      "character": "W",
+      "unicode": "U+0057",
+      "x": 78,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 88,
+      "encoding_hex": "0058",
+      "character": "X",
+      "unicode": "U+0058",
+      "x": 89,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 89,
+      "encoding_hex": "0059",
+      "character": "Y",
+      "unicode": "U+0059",
+      "x": 100,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 90,
+      "encoding_hex": "005A",
+      "character": "Z",
+      "unicode": "U+005A",
+      "x": 111,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 91,
+      "encoding_hex": "005B",
+      "character": "[",
+      "unicode": "U+005B",
+      "x": 122,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 92,
+      "encoding_hex": "005C",
+      "character": "\u00a5",
+      "unicode": "U+00A5",
+      "x": 133,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 93,
+      "encoding_hex": "005D",
+      "character": "]",
+      "unicode": "U+005D",
+      "x": 144,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 94,
+      "encoding_hex": "005E",
+      "character": "^",
+      "unicode": "U+005E",
+      "x": 155,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 95,
+      "encoding_hex": "005F",
+      "character": "_",
+      "unicode": "U+005F",
+      "x": 166,
+      "y": 101,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 96,
+      "encoding_hex": "0060",
+      "character": "`",
+      "unicode": "U+0060",
+      "x": 1,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 97,
+      "encoding_hex": "0061",
+      "character": "a",
+      "unicode": "U+0061",
+      "x": 12,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 98,
+      "encoding_hex": "0062",
+      "character": "b",
+      "unicode": "U+0062",
+      "x": 23,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 99,
+      "encoding_hex": "0063",
+      "character": "c",
+      "unicode": "U+0063",
+      "x": 34,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 100,
+      "encoding_hex": "0064",
+      "character": "d",
+      "unicode": "U+0064",
+      "x": 45,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 101,
+      "encoding_hex": "0065",
+      "character": "e",
+      "unicode": "U+0065",
+      "x": 56,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 102,
+      "encoding_hex": "0066",
+      "character": "f",
+      "unicode": "U+0066",
+      "x": 67,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 103,
+      "encoding_hex": "0067",
+      "character": "g",
+      "unicode": "U+0067",
+      "x": 78,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 104,
+      "encoding_hex": "0068",
+      "character": "h",
+      "unicode": "U+0068",
+      "x": 89,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 105,
+      "encoding_hex": "0069",
+      "character": "i",
+      "unicode": "U+0069",
+      "x": 100,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 106,
+      "encoding_hex": "006A",
+      "character": "j",
+      "unicode": "U+006A",
+      "x": 111,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 107,
+      "encoding_hex": "006B",
+      "character": "k",
+      "unicode": "U+006B",
+      "x": 122,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 108,
+      "encoding_hex": "006C",
+      "character": "l",
+      "unicode": "U+006C",
+      "x": 133,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 109,
+      "encoding_hex": "006D",
+      "character": "m",
+      "unicode": "U+006D",
+      "x": 144,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 110,
+      "encoding_hex": "006E",
+      "character": "n",
+      "unicode": "U+006E",
+      "x": 155,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 111,
+      "encoding_hex": "006F",
+      "character": "o",
+      "unicode": "U+006F",
+      "x": 166,
+      "y": 121,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 112,
+      "encoding_hex": "0070",
+      "character": "p",
+      "unicode": "U+0070",
+      "x": 1,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 113,
+      "encoding_hex": "0071",
+      "character": "q",
+      "unicode": "U+0071",
+      "x": 12,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 114,
+      "encoding_hex": "0072",
+      "character": "r",
+      "unicode": "U+0072",
+      "x": 23,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 115,
+      "encoding_hex": "0073",
+      "character": "s",
+      "unicode": "U+0073",
+      "x": 34,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 116,
+      "encoding_hex": "0074",
+      "character": "t",
+      "unicode": "U+0074",
+      "x": 45,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 117,
+      "encoding_hex": "0075",
+      "character": "u",
+      "unicode": "U+0075",
+      "x": 56,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 118,
+      "encoding_hex": "0076",
+      "character": "v",
+      "unicode": "U+0076",
+      "x": 67,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 119,
+      "encoding_hex": "0077",
+      "character": "w",
+      "unicode": "U+0077",
+      "x": 78,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 120,
+      "encoding_hex": "0078",
+      "character": "x",
+      "unicode": "U+0078",
+      "x": 89,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 121,
+      "encoding_hex": "0079",
+      "character": "y",
+      "unicode": "U+0079",
+      "x": 100,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 122,
+      "encoding_hex": "007A",
+      "character": "z",
+      "unicode": "U+007A",
+      "x": 111,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 123,
+      "encoding_hex": "007B",
+      "character": "{",
+      "unicode": "U+007B",
+      "x": 122,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 124,
+      "encoding_hex": "007C",
+      "character": "|",
+      "unicode": "U+007C",
+      "x": 133,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 125,
+      "encoding_hex": "007D",
+      "character": "}",
+      "unicode": "U+007D",
+      "x": 144,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 126,
+      "encoding_hex": "007E",
+      "character": "\u203e",
+      "unicode": "U+203E",
+      "x": 155,
+      "y": 141,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 161,
+      "encoding_hex": "00A1",
+      "character": "\uff61",
+      "unicode": "U+FF61",
+      "x": 12,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 162,
+      "encoding_hex": "00A2",
+      "character": "\uff62",
+      "unicode": "U+FF62",
+      "x": 23,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 163,
+      "encoding_hex": "00A3",
+      "character": "\uff63",
+      "unicode": "U+FF63",
+      "x": 34,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 164,
+      "encoding_hex": "00A4",
+      "character": "\uff64",
+      "unicode": "U+FF64",
+      "x": 45,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 165,
+      "encoding_hex": "00A5",
+      "character": "\uff65",
+      "unicode": "U+FF65",
+      "x": 56,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 166,
+      "encoding_hex": "00A6",
+      "character": "\uff66",
+      "unicode": "U+FF66",
+      "x": 67,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 167,
+      "encoding_hex": "00A7",
+      "character": "\uff67",
+      "unicode": "U+FF67",
+      "x": 78,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 168,
+      "encoding_hex": "00A8",
+      "character": "\uff68",
+      "unicode": "U+FF68",
+      "x": 89,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 169,
+      "encoding_hex": "00A9",
+      "character": "\uff69",
+      "unicode": "U+FF69",
+      "x": 100,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 170,
+      "encoding_hex": "00AA",
+      "character": "\uff6a",
+      "unicode": "U+FF6A",
+      "x": 111,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 171,
+      "encoding_hex": "00AB",
+      "character": "\uff6b",
+      "unicode": "U+FF6B",
+      "x": 122,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 172,
+      "encoding_hex": "00AC",
+      "character": "\uff6c",
+      "unicode": "U+FF6C",
+      "x": 133,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 173,
+      "encoding_hex": "00AD",
+      "character": "\uff6d",
+      "unicode": "U+FF6D",
+      "x": 144,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 174,
+      "encoding_hex": "00AE",
+      "character": "\uff6e",
+      "unicode": "U+FF6E",
+      "x": 155,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 175,
+      "encoding_hex": "00AF",
+      "character": "\uff6f",
+      "unicode": "U+FF6F",
+      "x": 166,
+      "y": 201,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 176,
+      "encoding_hex": "00B0",
+      "character": "\uff70",
+      "unicode": "U+FF70",
+      "x": 1,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 177,
+      "encoding_hex": "00B1",
+      "character": "\uff71",
+      "unicode": "U+FF71",
+      "x": 12,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 178,
+      "encoding_hex": "00B2",
+      "character": "\uff72",
+      "unicode": "U+FF72",
+      "x": 23,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 179,
+      "encoding_hex": "00B3",
+      "character": "\uff73",
+      "unicode": "U+FF73",
+      "x": 34,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 180,
+      "encoding_hex": "00B4",
+      "character": "\uff74",
+      "unicode": "U+FF74",
+      "x": 45,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 181,
+      "encoding_hex": "00B5",
+      "character": "\uff75",
+      "unicode": "U+FF75",
+      "x": 56,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 182,
+      "encoding_hex": "00B6",
+      "character": "\uff76",
+      "unicode": "U+FF76",
+      "x": 67,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 183,
+      "encoding_hex": "00B7",
+      "character": "\uff77",
+      "unicode": "U+FF77",
+      "x": 78,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 184,
+      "encoding_hex": "00B8",
+      "character": "\uff78",
+      "unicode": "U+FF78",
+      "x": 89,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 185,
+      "encoding_hex": "00B9",
+      "character": "\uff79",
+      "unicode": "U+FF79",
+      "x": 100,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 186,
+      "encoding_hex": "00BA",
+      "character": "\uff7a",
+      "unicode": "U+FF7A",
+      "x": 111,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 187,
+      "encoding_hex": "00BB",
+      "character": "\uff7b",
+      "unicode": "U+FF7B",
+      "x": 122,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 188,
+      "encoding_hex": "00BC",
+      "character": "\uff7c",
+      "unicode": "U+FF7C",
+      "x": 133,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 189,
+      "encoding_hex": "00BD",
+      "character": "\uff7d",
+      "unicode": "U+FF7D",
+      "x": 144,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 190,
+      "encoding_hex": "00BE",
+      "character": "\uff7e",
+      "unicode": "U+FF7E",
+      "x": 155,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 191,
+      "encoding_hex": "00BF",
+      "character": "\uff7f",
+      "unicode": "U+FF7F",
+      "x": 166,
+      "y": 221,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 192,
+      "encoding_hex": "00C0",
+      "character": "\uff80",
+      "unicode": "U+FF80",
+      "x": 1,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 193,
+      "encoding_hex": "00C1",
+      "character": "\uff81",
+      "unicode": "U+FF81",
+      "x": 12,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 194,
+      "encoding_hex": "00C2",
+      "character": "\uff82",
+      "unicode": "U+FF82",
+      "x": 23,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 195,
+      "encoding_hex": "00C3",
+      "character": "\uff83",
+      "unicode": "U+FF83",
+      "x": 34,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 196,
+      "encoding_hex": "00C4",
+      "character": "\uff84",
+      "unicode": "U+FF84",
+      "x": 45,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 197,
+      "encoding_hex": "00C5",
+      "character": "\uff85",
+      "unicode": "U+FF85",
+      "x": 56,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 198,
+      "encoding_hex": "00C6",
+      "character": "\uff86",
+      "unicode": "U+FF86",
+      "x": 67,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 199,
+      "encoding_hex": "00C7",
+      "character": "\uff87",
+      "unicode": "U+FF87",
+      "x": 78,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 200,
+      "encoding_hex": "00C8",
+      "character": "\uff88",
+      "unicode": "U+FF88",
+      "x": 89,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 201,
+      "encoding_hex": "00C9",
+      "character": "\uff89",
+      "unicode": "U+FF89",
+      "x": 100,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 202,
+      "encoding_hex": "00CA",
+      "character": "\uff8a",
+      "unicode": "U+FF8A",
+      "x": 111,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 203,
+      "encoding_hex": "00CB",
+      "character": "\uff8b",
+      "unicode": "U+FF8B",
+      "x": 122,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 204,
+      "encoding_hex": "00CC",
+      "character": "\uff8c",
+      "unicode": "U+FF8C",
+      "x": 133,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 205,
+      "encoding_hex": "00CD",
+      "character": "\uff8d",
+      "unicode": "U+FF8D",
+      "x": 144,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 206,
+      "encoding_hex": "00CE",
+      "character": "\uff8e",
+      "unicode": "U+FF8E",
+      "x": 155,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 207,
+      "encoding_hex": "00CF",
+      "character": "\uff8f",
+      "unicode": "U+FF8F",
+      "x": 166,
+      "y": 241,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 208,
+      "encoding_hex": "00D0",
+      "character": "\uff90",
+      "unicode": "U+FF90",
+      "x": 1,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 209,
+      "encoding_hex": "00D1",
+      "character": "\uff91",
+      "unicode": "U+FF91",
+      "x": 12,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 210,
+      "encoding_hex": "00D2",
+      "character": "\uff92",
+      "unicode": "U+FF92",
+      "x": 23,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 211,
+      "encoding_hex": "00D3",
+      "character": "\uff93",
+      "unicode": "U+FF93",
+      "x": 34,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 212,
+      "encoding_hex": "00D4",
+      "character": "\uff94",
+      "unicode": "U+FF94",
+      "x": 45,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 213,
+      "encoding_hex": "00D5",
+      "character": "\uff95",
+      "unicode": "U+FF95",
+      "x": 56,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 214,
+      "encoding_hex": "00D6",
+      "character": "\uff96",
+      "unicode": "U+FF96",
+      "x": 67,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 215,
+      "encoding_hex": "00D7",
+      "character": "\uff97",
+      "unicode": "U+FF97",
+      "x": 78,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 216,
+      "encoding_hex": "00D8",
+      "character": "\uff98",
+      "unicode": "U+FF98",
+      "x": 89,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 217,
+      "encoding_hex": "00D9",
+      "character": "\uff99",
+      "unicode": "U+FF99",
+      "x": 100,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 218,
+      "encoding_hex": "00DA",
+      "character": "\uff9a",
+      "unicode": "U+FF9A",
+      "x": 111,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 219,
+      "encoding_hex": "00DB",
+      "character": "\uff9b",
+      "unicode": "U+FF9B",
+      "x": 122,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 220,
+      "encoding_hex": "00DC",
+      "character": "\uff9c",
+      "unicode": "U+FF9C",
+      "x": 133,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 221,
+      "encoding_hex": "00DD",
+      "character": "\uff9d",
+      "unicode": "U+FF9D",
+      "x": 144,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 222,
+      "encoding_hex": "00DE",
+      "character": "\uff9e",
+      "unicode": "U+FF9E",
+      "x": 155,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 223,
+      "encoding_hex": "00DF",
+      "character": "\uff9f",
+      "unicode": "U+FF9F",
+      "x": 166,
+      "y": 261,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 224,
+      "encoding_hex": "00E0",
+      "character": null,
+      "unicode": null,
+      "x": 1,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 225,
+      "encoding_hex": "00E1",
+      "character": null,
+      "unicode": null,
+      "x": 12,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 226,
+      "encoding_hex": "00E2",
+      "character": null,
+      "unicode": null,
+      "x": 23,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 227,
+      "encoding_hex": "00E3",
+      "character": null,
+      "unicode": null,
+      "x": 34,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 228,
+      "encoding_hex": "00E4",
+      "character": null,
+      "unicode": null,
+      "x": 45,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 229,
+      "encoding_hex": "00E5",
+      "character": null,
+      "unicode": null,
+      "x": 56,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 230,
+      "encoding_hex": "00E6",
+      "character": null,
+      "unicode": null,
+      "x": 67,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 231,
+      "encoding_hex": "00E7",
+      "character": null,
+      "unicode": null,
+      "x": 78,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 232,
+      "encoding_hex": "00E8",
+      "character": null,
+      "unicode": null,
+      "x": 89,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 233,
+      "encoding_hex": "00E9",
+      "character": null,
+      "unicode": null,
+      "x": 100,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 234,
+      "encoding_hex": "00EA",
+      "character": null,
+      "unicode": null,
+      "x": 111,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 235,
+      "encoding_hex": "00EB",
+      "character": null,
+      "unicode": null,
+      "x": 122,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 236,
+      "encoding_hex": "00EC",
+      "character": null,
+      "unicode": null,
+      "x": 133,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 237,
+      "encoding_hex": "00ED",
+      "character": null,
+      "unicode": null,
+      "x": 144,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 238,
+      "encoding_hex": "00EE",
+      "character": null,
+      "unicode": null,
+      "x": 155,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 239,
+      "encoding_hex": "00EF",
+      "character": null,
+      "unicode": null,
+      "x": 166,
+      "y": 281,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 240,
+      "encoding_hex": "00F0",
+      "character": null,
+      "unicode": null,
+      "x": 1,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 241,
+      "encoding_hex": "00F1",
+      "character": null,
+      "unicode": null,
+      "x": 12,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 242,
+      "encoding_hex": "00F2",
+      "character": null,
+      "unicode": null,
+      "x": 23,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 243,
+      "encoding_hex": "00F3",
+      "character": null,
+      "unicode": null,
+      "x": 34,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 244,
+      "encoding_hex": "00F4",
+      "character": null,
+      "unicode": null,
+      "x": 45,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 245,
+      "encoding_hex": "00F5",
+      "character": null,
+      "unicode": null,
+      "x": 56,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 246,
+      "encoding_hex": "00F6",
+      "character": null,
+      "unicode": null,
+      "x": 67,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 247,
+      "encoding_hex": "00F7",
+      "character": null,
+      "unicode": null,
+      "x": 78,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 248,
+      "encoding_hex": "00F8",
+      "character": null,
+      "unicode": null,
+      "x": 89,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 249,
+      "encoding_hex": "00F9",
+      "character": null,
+      "unicode": null,
+      "x": 100,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 250,
+      "encoding_hex": "00FA",
+      "character": null,
+      "unicode": null,
+      "x": 111,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 251,
+      "encoding_hex": "00FB",
+      "character": null,
+      "unicode": null,
+      "x": 122,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 252,
+      "encoding_hex": "00FC",
+      "character": null,
+      "unicode": null,
+      "x": 133,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 253,
+      "encoding_hex": "00FD",
+      "character": null,
+      "unicode": null,
+      "x": 144,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 254,
+      "encoding_hex": "00FE",
+      "character": null,
+      "unicode": null,
+      "x": 155,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    },
+    {
+      "encoding": 255,
+      "encoding_hex": "00FF",
+      "character": null,
+      "unicode": null,
+      "x": 166,
+      "y": 301,
+      "width": 9,
+      "height": 18,
+      "bbx": [
+        9,
+        18,
+        0,
+        -2
+      ],
+      "advance": [
+        9,
+        0
+      ]
+    }
+  ]
+}
